@@ -83,7 +83,7 @@ def test_requests(tmp, root):
             check("request has only allowed keys", set(req) == {"id", "audio_file", "audio_sha256", "duration_s",
                                                                 "system", "prompt", "prompt_sha256", "decision"}, sorted(req))
             check("prompt ends with the reply reminder", prompt.rstrip().endswith(
-                f"<score>N</score>, with N a whole number from 0 to {core.MAX_SCORE[entry['aspect']]}.")
+                f"<score>N</score>, with N an integer from 0 to {core.MAX_SCORE[entry['aspect']]}.")
                 and f"Now grade the CoT above on {aspect_name}." in prompt.rsplit("</cot>", 1)[1])
             dec = req["decision"]
             dec_text = dec["instruction"] + dec["material"] + "".join(dec["levels"])
