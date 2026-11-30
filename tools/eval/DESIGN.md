@@ -157,3 +157,10 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 - **Models pinned by revision**, plus MiniCPM-o 4.5 (thinking off: with it on, it often thought until the end and wrote no score), gemma-4 E2B and 12B (clips over 30 s skipped), and **homi**, a decision model (Qwen3-Omni + LoRA + readout head) run by `decide.py`. homi picks a score level from options worded as the rubric's levels; it is asked with the levels in order and reversed, and the two are averaged, because it leans toward the first letters.
 - **`bench.py`** in the repo's top folder: `list`, `run`, `submit` (one Slurm job for several judges), `score` (both parses), `compare` (one table across judges). Machine settings are in `local.yaml`, which git ignores.
 
+## Changes in v0.4 (2026-11-30)
+
+- **`rubric_v2.md`**: only section 3 (Temporal Ordering) changed. It now says what the Temporal dataset's labels mean: every stated timing relationship must be right; skipping sounds is allowed; "immediately" must be exact; "last" must be true, except in a first-appearance list on a question about first appearance. v1 asked only for the "task-critical" relationship, which was looser than the labels.
+- **homi gets the whole rubric section and the grading rules.** Before, it got the section's meaning, one option per score level and the rule about wrong answers, but not the notes or the other rules, so earlier homi numbers are not comparable with the other judges'. Not yet run on a GPU in this form.
+- **Temporal dataset updated** (new revision in `benchmark.yaml`): 16 natural CoTs replaced.
+- Runs made before this version cannot be scored with this code (the prompt files' hashes differ), and their numbers should not be compared with new ones.
+

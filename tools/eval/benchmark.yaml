@@ -16,9 +16,9 @@ datasets:
   content_hash: e71b8e3e24de4d05b3959f996de0391784f550a03252d1e42b63a865014b93a2
 - aspect: temporal
   repo: LALM-as-a-JudgeBench/Temporal
-  revision: 94d0c188cf73907f6d0d0b1f84e67b007f9525e1
+  revision: cc152e49eb6b8684edc84efc9d5344b8407b1192
   path: data
-  content_hash: e0ac3bff84f62f9f4698670993975f033ecda908f274aacd5142cd40a2b88032
+  content_hash: 63f81cc60ab4539477125fe1660ee98c6cea57649a22939362d985ca9cefa034
 - aspect: acoustic
   repo: LALM-as-a-JudgeBench/Acoustic
   revision: 5f526511238dbc4c3ce432e5d46825381b394546

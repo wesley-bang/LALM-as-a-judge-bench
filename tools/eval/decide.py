@@ -5,9 +5,9 @@
 
 homi (egma-ai/homi) is Qwen3-Omni-30B-A3B-Instruct with a LoRA and a readout head: it writes no text, it gives a
 probability to each option of a question. Each request becomes one question: the grading instruction (the aspect's
-name, its rubric meaning and the rule about wrong answers), the material (question, options, CoT; plus the aspect's
+name, its whole rubric section with the notes, and the grading rules of the judge prompt), the material (question, options, CoT; plus the aspect's
 system note, if any, since homi takes no system message) and one option per score level, worded as in the rubric.
-It sees what a generative judge sees, in another form; never a gold score, the answer key or an id.
+So it gets what a generative judge gets, except the reply format; never a gold score, the answer key or an id.
 
 homi leans toward the first letters, so each request is asked twice, with the levels in order (0 first) and in
 reverse, and the two probability lists are averaged. The record has infer.py's fields, with reply

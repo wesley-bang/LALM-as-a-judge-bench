@@ -83,7 +83,7 @@ Set `max_audio_s` for models that cut audio at a fixed length (many cut at 30 s)
 | `extract.py` | The parser LLM and its checks |
 | `selftest.py` | The CPU check of all of the above |
 | `benchmark.yaml` | The aspect datasets, pinned by commit and content hash |
-| `rubric_v1.md` | The lab's rubric, frozen |
+| `rubric_v2.md` | The rubric the judge prompt uses. `rubric_v1.md` is the earlier one; only the temporal section differs |
 | `prompts/` | The judge prompt (`judge_v2.txt`; `judge_v1.txt` is the earlier one), the parser prompt, aspect names |
 | `tests/` | The parser test cases and their runner |
 | `slurm/infer.sbatch` | A SLURM template |

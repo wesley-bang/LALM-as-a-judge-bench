@@ -87,6 +87,9 @@ def test_requests(tmp, root):
                 and f"Now grade the CoT above on {aspect_name}." in prompt.rsplit("</cot>", 1)[1])
             dec = req["decision"]
             dec_text = dec["instruction"] + dec["material"] + "".join(dec["levels"])
+            check("decision parts hold the whole rubric section and the grading rules",
+                  core.rubric_sections()[entry["aspect"]] in dec["instruction"]
+                  and core.grading_rules(entry["aspect"], core.load_aspects()) in dec["instruction"])
             check("decision parts: one option per score level", len(dec["levels"]) == core.MAX_SCORE[entry["aspect"]] + 1)
             check("decision parts hold the CoT and the question", cot["text"] in dec["material"] and row["question"] in dec["material"])
             leaked = [f for f in forbidden if f and f in dec_text]
