@@ -48,7 +48,7 @@ One request per CoT: the audio and one prompt, built from four fields read by na
 
 ## The judge prompt
 
-`prompts/judge_v1.txt`, filled with the question, lettered options, the CoT, the aspect's name and range, and the aspect's section of `rubric_v1.md` (a frozen copy of `semantic_track/docs/RUBRIC.md`, 2026-09-07). An aspect may also set a `system` note in `prompts/aspects_v1.json`; it goes into the system message, after the model's own system prompt. Only `acoustic` sets one: its clips hold Audio A, one second of silence, then Audio B, and the note says so in the words of the judge prompt the acoustic set was built with. The hashes of all prompt files go into every run; `score.py` refuses a run whose prompt files have changed.
+`prompts/judge_v1.txt`, filled with the question, lettered options, the CoT, the aspect's name and range, and the aspect's section of `rubric_20261130.md` (the lab's rubric). An aspect may also set a `system` note in `prompts/aspects_v1.json`; it goes into the system message, after the model's own system prompt. Only `acoustic` sets one: its clips hold Audio A, one second of silence, then Audio B, and the note says so in the words of the judge prompt the acoustic set was built with. The hashes of all prompt files go into every run; `score.py` refuses a run whose prompt files have changed.
 
 | # | What can go wrong | How it is handled |
 |---|---|---|
@@ -167,4 +167,7 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 ## Changes in v0.5 (2026-11-30)
 
 - **`rubric_20261130.md`**: only section 1 (Event Occurrence) changed since `rubric_v2.md`, in two places. "Or simple arithmetic based on audio events" is gone from its meaning, since arithmetic mistakes are scored under reasoning. The note on which sound occurs more often now reads "If the CoT says that the wrong sound occurs more often, score **0**"; `rubric_v2.md` gave 0 for choosing the wrong sound, which contradicted the last note of the section (right count, wrong option: score 1).
+- **Rubric files are named by date.** `rubric_v1.md` and `rubric_v2.md` are removed; they are in the git history up to commit 04dcd45.
 - Runs made with `rubric_v2.md` cannot be scored with this code. Only the prompts of `occurrence` differ.
+- **The distinct-count exception is gone** (it was in `core.py`, commit 17a11ee): every occurrence question gets section 1 as written, so a sound called by the name of a different source scores 0 there too.
+- **Occurrence dataset updated** (new revision in `benchmark.yaml`): the scores of `occurrence-0265-natural-1` and `occurrence-0271-natural-1` are 0, by the same rule.
