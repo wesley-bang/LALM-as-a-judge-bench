@@ -164,3 +164,7 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 - **Temporal dataset updated** (new revision in `benchmark.yaml`): 16 natural CoTs replaced.
 - Runs made before this version cannot be scored with this code (the prompt files' hashes differ), and their numbers should not be compared with new ones.
 
+## Changes in v0.5 (2026-11-30)
+
+- **`rubric_20261130.md`**: only section 1 (Event Occurrence) changed since `rubric_v2.md`, in two places. "Or simple arithmetic based on audio events" is gone from its meaning, since arithmetic mistakes are scored under reasoning. The note on which sound occurs more often now reads "If the CoT says that the wrong sound occurs more often, score **0**"; `rubric_v2.md` gave 0 for choosing the wrong sound, which contradicted the last note of the section (right count, wrong option: score 1).
+- Runs made with `rubric_v2.md` cannot be scored with this code. Only the prompts of `occurrence` differ.

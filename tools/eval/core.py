@@ -18,11 +18,11 @@ if str(TOOLS_DIR) not in sys.path:
 from schema import FORMAT_VERSION, MAX_SCORE, METRICS  # noqa: E402
 
 BENCHMARK_FILE = EVAL_DIR / "benchmark.yaml"
-RUBRIC_FILE = EVAL_DIR / "rubric_v2.md"  # v2 (2026-11-30): only the temporal section differs from v1
+RUBRIC_FILE = EVAL_DIR / "rubric_20261130.md"  # rubric_v2.md with two edits in section 1 (2026-11-30)
 ASPECTS_FILE = EVAL_DIR / "prompts" / "aspects_v1.json"
 JUDGE_PROMPT_FILE = EVAL_DIR / "prompts" / "judge_v2.txt"  # 2026-11-30 (format pilot v4)
 EXTRACT_PROMPT_FILE = EVAL_DIR / "prompts" / "extract_v1.txt"
-PROMPT_VERSION = "judge_v2-rubric_v2-distinct_v1-integer"
+PROMPT_VERSION = "judge_v2-rubric_20261130-distinct_v1-integer"
 
 # A CoT, question or option holding one of these could break out of its block in the prompt, open a thinking
 # block the parser would drop, or be read as a chat-template token: the prompt's own tags in any case or
