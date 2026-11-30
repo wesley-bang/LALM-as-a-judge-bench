@@ -32,7 +32,7 @@ This metric asks: **Does the CoT correctly recognize what exists in the audio, a
 - If the audio contains a doorbell and the CoT says there is a doorbell, score **1**.
 - If the audio does not contain dog barking but the CoT claims that a dog is barking, score **0**.
 - If the task asks which instrument is playing and the CoT mistakes a piano for a guitar, score **0**.
-- A sound described by the name of a different source is misidentified, even when the CoT hedges (“it sounds like a rooster” for a hen), so score **0**.
+- A sound described by the name of a different source is misidentified, even when the CoT hedges, so score **0**.
 - If the bell rings three times and the CoT says it rings three times, score **1**.
 - If the bell rings three times but the CoT says it rings twice, score **0**.
 - If the task asks which sound occurs more often and the CoT chooses the wrong sound, score **0**.
