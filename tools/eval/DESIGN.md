@@ -170,4 +170,4 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 - **Rubric files are named by date.** `rubric_v1.md` and `rubric_v2.md` are removed; they are in the git history up to commit 04dcd45.
 - Runs made with `rubric_v2.md` cannot be scored with this code. Only the prompts of `occurrence` differ.
 - **The distinct-count exception is gone** (it was in `core.py`, commit 17a11ee): every occurrence question gets section 1 as written, so a sound called by the name of a different source scores 0 there too.
-- **Occurrence dataset updated** (new revision in `benchmark.yaml`): the scores of `occurrence-0265-natural-1` and `occurrence-0271-natural-1` are 0, by the same rule.
+- **Occurrence dataset updated** (new revision in `benchmark.yaml`): the scores of `occurrence-0265-natural-1` and `occurrence-0271-natural-1` are 0, by the same rule; ten natural counting questions are exchanged, so natural scores are 125 / 125 again and the final option disagrees with the score on 11 of the 100 natural counting CoTs (its card lists the exchanges).
