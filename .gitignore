@@ -1,0 +1,7 @@
+# keys and machine settings
+.env
+local.yaml
+# run outputs (audio copies, replies, parser cache)
+runs/
+__pycache__/
+*.pyc

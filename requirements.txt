@@ -1,0 +1,7 @@
+# Python 3.11 or newer: bench.py, requests, scoring, the parser LLM, selftest (CPU only).
+datasets==5.2.0
+pyarrow==26.0.1
+soundfile==0.14.0
+huggingface_hub==2.4.0
+pyyaml==6.0.3
+openai==3.51.0

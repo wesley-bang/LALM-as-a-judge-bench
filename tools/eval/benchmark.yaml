@@ -1,0 +1,36 @@
+# The aspect datasets a judge is evaluated on (format 1.4, all private repos of the LALM-as-a-JudgeBench org).
+# Each entry fixes the data: the repo, the commit, the folder of Parquet files, and the content hash that
+# tools/validate.py prints for that folder. A run stops if the data it reads does not match.
+# To move to a new version of a dataset, change its revision and content_hash together (and use new run folders).
+format_version: "1.4"
+datasets:
+- aspect: occurrence
+  repo: LALM-as-a-JudgeBench/Occurrence
+  revision: cdeaac070b84ccb291c178fb8786c36dc95b8e25
+  path: data
+  content_hash: 7efbf9296df98920e142e9642dd8687aa8fd11e6f53eaba24b6ce9abdbfdfccf
+- aspect: content
+  repo: LALM-as-a-JudgeBench/m2_content
+  revision: a438e187e61ce906ceccfe334c0168daf04683b4
+  path: data
+  content_hash: e71b8e3e24de4d05b3959f996de0391784f550a03252d1e42b63a865014b93a2
+- aspect: temporal
+  repo: LALM-as-a-JudgeBench/Temporal
+  revision: 94d0c188cf73907f6d0d0b1f84e67b007f9525e1
+  path: data
+  content_hash: e0ac3bff84f62f9f4698670993975f033ecda908f274aacd5142cd40a2b88032
+- aspect: acoustic
+  repo: LALM-as-a-JudgeBench/Acoustic
+  revision: 5f526511238dbc4c3ce432e5d46825381b394546
+  path: data
+  content_hash: 93c0a1dd1fc11476e9dca2c1ba5d5346325ef89ca5b2fc26d21dd415a59aabb0
+- aspect: binding
+  repo: LALM-as-a-JudgeBench/m6_binding
+  revision: d43344039888484eb876c9b3beccfc0cd86bb4be
+  path: data
+  content_hash: bcd1ed2884244a82b5a987e906d1c99ebab9a7046de9b07cc2c6b80a28e2aa08
+- aspect: reasoning
+  repo: LALM-as-a-JudgeBench/Reasoning
+  revision: b8c194ee24296ab27177f6f3d7019ec871827985
+  path: data
+  content_hash: 9305a45d09383b479aef9ed544c461a94c4095ff889d74585a941665e11a830c

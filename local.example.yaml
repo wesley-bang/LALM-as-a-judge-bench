@@ -1,0 +1,16 @@
+# Machine settings for bench.py. Copy to local.yaml (which git ignores) and fill in.
+python:                       # the interpreter of each environment
+  cpu: python3                # requests, scoring, the parser LLM: pip install -r requirements.txt
+  vllm: /path/to/venv-vllm/bin/python    # generative judges: pip install -r tools/eval/requirements-vllm.txt
+  homi: /path/to/homi_env/bin/python     # homi (decision model): see egma-ai/homi for its environment
+homi_dir: /path/to/homi_weights          # homi's adapter, readout head and predict.py (egma-ai/homi)
+hf_home: null                 # HF cache with the models (and, after `submit` prepares, the datasets)
+env_file: .env                # KEY=VALUE lines: OPENAI_API_KEY (or OPENAI_KEY), HF_TOKEN. Never commit it.
+slurm:                        # for bench.py submit
+  account: FILL
+  partition: FILL
+  gres: gpu:1
+  cpus_per_task: 12
+  mem: 160G
+  time: "01:00:00"
+  exclude: null               # nodes to avoid, e.g. "node[01-03]"

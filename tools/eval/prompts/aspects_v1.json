@@ -1,0 +1,80 @@
+{
+  "occurrence": {
+    "rubric_number": 1,
+    "name": "Event Occurrence",
+    "aliases": [
+      "occurrence",
+      "event occurrence",
+      "grounding",
+      "event grounding",
+      "source grounding",
+      "counting",
+      "count",
+      "quantitative tracking",
+      "metric 1",
+      "事件出現",
+      "事件/來源定位",
+      "計數"
+    ]
+  },
+  "content": {
+    "rubric_number": 2,
+    "name": "Speech / Semantic Content",
+    "aliases": [
+      "speech content",
+      "semantic content",
+      "content",
+      "metric 2",
+      "語音/語意內容"
+    ]
+  },
+  "temporal": {
+    "rubric_number": 3,
+    "name": "Temporal Ordering",
+    "aliases": [
+      "temporal",
+      "ordering",
+      "time order",
+      "metric 3",
+      "時間順序"
+    ]
+  },
+  "acoustic": {
+    "rubric_number": 4,
+    "name": "Acoustic / Paralinguistic Attributes",
+    "aliases": [
+      "acoustic",
+      "paralinguistic",
+      "acoustic attributes",
+      "metric 4",
+      "聲學/副語言屬性"
+    ],
+    "system": "You will receive an audio recording containing Audio A followed by one second of separating silence and then Audio B.\n\nThe separating silence is not part of either audio segment."
+  },
+  "binding": {
+    "rubric_number": 5,
+    "name": "Evidence Attribution / Target Binding",
+    "aliases": [
+      "evidence attribution",
+      "target binding",
+      "binding",
+      "attribution",
+      "speaker attribution",
+      "metric 5",
+      "證據歸屬/目標綁定"
+    ]
+  },
+  "reasoning": {
+    "rubric_number": 6,
+    "name": "Reasoning / Decision Validity",
+    "aliases": [
+      "reasoning",
+      "decision validity",
+      "logic",
+      "metric 6",
+      "推理/決策有效性"
+    ],
+    "rule_check": "Take what the CoT says it heard as given, even where it is wrong, and check whether its reasoning and final answer follow from it. Use the clip only to understand the question.",
+    "rule_answer": "A final answer that does not follow from the CoT's own observations is this kind of mistake. A final answer that is wrong only because an observation was wrong is not."
+  }
+}
