@@ -10,10 +10,10 @@ datasets:
   path: data
   content_hash: 1d8f4f3faec00c3c3b1368670e8ce385602bc77de3d3d6a4be90cf204971d240
 - aspect: content
-  repo: LALM-as-a-JudgeBench/m2_content
-  revision: a438e187e61ce906ceccfe334c0168daf04683b4
+  repo: LALM-as-a-JudgeBench/Content
+  revision: b8daf12c017828d6833b0f3ba048926a93e28afd   # v2: 34 questions, 68 CoTs
   path: data
-  content_hash: e71b8e3e24de4d05b3959f996de0391784f550a03252d1e42b63a865014b93a2
+  content_hash: 71a65f0aa382f6abcc3d4cc6779ebd011017084ed7ac66957b3f30f8792ecb59
 - aspect: temporal
   repo: LALM-as-a-JudgeBench/Temporal
   revision: cc152e49eb6b8684edc84efc9d5344b8407b1192
@@ -25,8 +25,8 @@ datasets:
   path: data
   content_hash: 93c0a1dd1fc11476e9dca2c1ba5d5346325ef89ca5b2fc26d21dd415a59aabb0
 - aspect: binding
-  repo: LALM-as-a-JudgeBench/m6_binding
-  revision: d43344039888484eb876c9b3beccfc0cd86bb4be
+  repo: LALM-as-a-JudgeBench/Binding
+  revision: 3133af497cab3d2f862f4bb40bef776f29503afd   # same data as d4334403; only the card changed
   path: data
   content_hash: bcd1ed2884244a82b5a987e906d1c99ebab9a7046de9b07cc2c6b80a28e2aa08
 - aspect: reasoning

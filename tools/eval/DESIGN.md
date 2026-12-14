@@ -178,3 +178,5 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 - **`judge_v2.txt` says "a whole number" again**, as in Angus's frozen prompt; commit 04dcd45 had changed it to "an integer" in two places.
 - **`judge_v1.txt` is removed**; it is in the git history up to commit a1130e9.
 - Runs made before this version cannot be scored with this code (the prompt's hash differs).
+- **Content is pinned at its v2** (`b8daf12c`): 34 questions and 68 CoTs, the ones that passed the second review of 2026-11-30. The earlier pin `a438e187` held the 68 questions from before that review. Runs made with the old pin cannot be scored with this code.
+- **Repo names**: `m2_content` and `m6_binding` are now `Content` and `Binding` (the Hub redirects the old names). Binding moves to `3133af49`, whose data is byte-identical to `d4334403` (same content hash).

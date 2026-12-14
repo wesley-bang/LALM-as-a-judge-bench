@@ -6,10 +6,10 @@ This repo runs audio judges on the benchmark's six aspect datasets and scores th
 | Aspect | What the judge checks | Dataset |
 |---|---|---|
 | occurrence | the sounds the CoT says it heard are there (and counted right) | `LALM-as-a-JudgeBench/Occurrence` |
-| content | what is said in the clip | `LALM-as-a-JudgeBench/m2_content` |
+| content | what is said in the clip | `LALM-as-a-JudgeBench/Content` |
 | temporal | the order of sounds | `LALM-as-a-JudgeBench/Temporal` |
 | acoustic | how things sound (pitch, emotion, voice, ...) | `LALM-as-a-JudgeBench/Acoustic` |
-| binding | evidence goes to the right speaker, sound or option | `LALM-as-a-JudgeBench/m6_binding` |
+| binding | evidence goes to the right speaker, sound or option | `LALM-as-a-JudgeBench/Binding` |
 | reasoning | the conclusion follows from what the CoT heard | `LALM-as-a-JudgeBench/Reasoning` |
 
 The judge hears the clip and reads the question, the options and one CoT. It is told which aspect to grade, gets that
