@@ -48,7 +48,7 @@ One request per CoT: the audio and one prompt, built from four fields read by na
 
 ## The judge prompt
 
-`prompts/judge_v1.txt`, filled with the question, lettered options, the CoT, the aspect's name and range, and the aspect's section of `rubric_20261130.md` (the lab's rubric). An aspect may also set a `system` note in `prompts/aspects_v1.json`; it goes into the system message, after the model's own system prompt. Only `acoustic` sets one: its clips hold Audio A, one second of silence, then Audio B, and the note says so in the words of the judge prompt the acoustic set was built with. The hashes of all prompt files go into every run; `score.py` refuses a run whose prompt files have changed.
+`prompts/judge_v2.txt`, filled with the question, lettered options, the CoT, the aspect's name and range, and the aspect's section of `rubric_20261130.md` (the lab's rubric). An aspect may also set a `system` note in `prompts/aspects_v1.json`; it goes into the system message, after the model's own system prompt. Only `acoustic` sets one: its clips hold Audio A, one second of silence, then Audio B, and the note says so in the words of the judge prompt the acoustic set was built with. The hashes of all prompt files go into every run; `score.py` refuses a run whose prompt files have changed.
 
 | # | What can go wrong | How it is handled |
 |---|---|---|
@@ -171,3 +171,10 @@ A separate agent attacked design v0.1 and its prompts. What changed:
 - Runs made with `rubric_v2.md` cannot be scored with this code. Only the prompts of `occurrence` differ.
 - **The distinct-count exception is gone** (it was in `core.py`, commit 17a11ee): every occurrence question gets section 1 as written, so a sound called by the name of a different source scores 0 there too.
 - **Occurrence dataset updated** (new revision in `benchmark.yaml`): the scores of `occurrence-0265-natural-1` and `occurrence-0271-natural-1` are 0, by the same rule; ten natural counting questions are exchanged, so natural scores are 125 / 125 again and the final option disagrees with the score on 11 of the 100 natural counting CoTs (its card lists the exchanges).
+
+## Changes in v0.6 (2026-12-14)
+
+- **One judge setting everywhere**: the judge prompt is Angus's frozen prompt of 2026-11-30 (format pilot v4; file sha256 470df4694d046a86...), the rubric is `rubric_20261130.md`, and no question gets a relaxed rule. The same three are in the template repo `LALM-as-a-JudgeBench/data_template`.
+- **`judge_v2.txt` says "a whole number" again**, as in Angus's frozen prompt; commit 04dcd45 had changed it to "an integer" in two places.
+- **`judge_v1.txt` is removed**; it is in the git history up to commit a1130e9.
+- Runs made before this version cannot be scored with this code (the prompt's hash differs).

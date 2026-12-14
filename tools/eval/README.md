@@ -84,6 +84,6 @@ Set `max_audio_s` for models that cut audio at a fixed length (many cut at 30 s)
 | `selftest.py` | The CPU check of all of the above |
 | `benchmark.yaml` | The aspect datasets, pinned by commit and content hash |
 | `rubric_20261130.md` | The rubric the judge prompt uses |
-| `prompts/` | The judge prompt (`judge_v2.txt`; `judge_v1.txt` is the earlier one), the parser prompt, aspect names |
+| `prompts/` | The judge prompt (`judge_v2.txt`), the parser prompt, aspect names |
 | `tests/` | The parser test cases and their runner |
 | `slurm/infer.sbatch` | A SLURM template |
