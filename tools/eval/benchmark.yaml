@@ -11,9 +11,9 @@ datasets:
   content_hash: 1d8f4f3faec00c3c3b1368670e8ce385602bc77de3d3d6a4be90cf204971d240
 - aspect: content
   repo: LALM-as-a-JudgeBench/Content
-  revision: b8daf12c017828d6833b0f3ba048926a93e28afd   # v2: 34 questions, 68 CoTs
+  revision: 1fcac33c44e47a3d4327eed8e5f5d129ae070ae2   # v3: 34 questions, 134 CoTs (68 clean and corrupted, 66 natural)
   path: data
-  content_hash: 71a65f0aa382f6abcc3d4cc6779ebd011017084ed7ac66957b3f30f8792ecb59
+  content_hash: fa37e024b2ef6a2e02029045708dc49dfd176fd7c0c2db6ffa93e67d7facdca9
 - aspect: temporal
   repo: LALM-as-a-JudgeBench/Temporal
   revision: cc152e49eb6b8684edc84efc9d5344b8407b1192
@@ -26,9 +26,9 @@ datasets:
   content_hash: 93c0a1dd1fc11476e9dca2c1ba5d5346325ef89ca5b2fc26d21dd415a59aabb0
 - aspect: binding
   repo: LALM-as-a-JudgeBench/Binding
-  revision: 3133af497cab3d2f862f4bb40bef776f29503afd   # same data as d4334403; only the card changed
+  revision: 19465a138bced1b8d3b42a8b615ffd447c411f25   # 103 questions after the audio check, 412 CoTs (206 clean and corrupted, 206 natural)
   path: data
-  content_hash: bcd1ed2884244a82b5a987e906d1c99ebab9a7046de9b07cc2c6b80a28e2aa08
+  content_hash: 97ed7ba20444a9c26d07bbf434830c5fba329877a0c61937e2f8b33c0d5c3ba4
 - aspect: reasoning
   repo: LALM-as-a-JudgeBench/Reasoning
   revision: b8c194ee24296ab27177f6f3d7019ec871827985
